@@ -1,0 +1,28 @@
+t-demo
+ rmdir git-demo
+ rm -rf git-demo
+ mkdir GITHUB-devops
+
+ rm -rf GITHUB-devops
+ cd git-hub-devops
+ git init
+ git status
+ ls
+ touch yesting.py
+ touch testing.py
+ rm yesting.py
+ git status
+ git add testing.py
+ git status
+ git commit-m
+ git commit -m
+ git commit -m "add testing.py"
+ git status
+ ls
+ rm testing.py
+ ls
+ git status
+ git restore testing.py
+ ls
+ git status
+ history
